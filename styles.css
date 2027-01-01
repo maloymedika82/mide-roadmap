@@ -869,6 +869,7 @@ a {
   margin: 0;
   font-size: 12px;
   color: var(--text-dim);
+  overflow-wrap: anywhere;
 }
 
 .d-block .src-list {
@@ -880,6 +881,8 @@ a {
   display: flex;
   gap: 6px;
   align-items: baseline;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .d-block .src-list li::before {
@@ -932,7 +935,7 @@ a {
 .reuse-grid {
   display: grid;
   gap: 9px;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
 }
 
 .reuse-item {
@@ -943,6 +946,7 @@ a {
   display: grid;
   gap: 4px;
   align-content: start;
+  min-width: 0;
 }
 
 .reuse-item h3 {
@@ -951,6 +955,7 @@ a {
   font-weight: 640;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 7px;
 }
 
@@ -978,11 +983,13 @@ a {
   margin: 0;
   font-size: 12px;
   color: var(--text-dim);
+  overflow-wrap: anywhere;
 }
 
 .reuse-item .reuse-src {
   font-size: 11px;
   color: var(--text-faint);
+  overflow-wrap: anywhere;
 }
 
 /* ---------- footer ---------- */
@@ -999,6 +1006,10 @@ a {
 
 .site-footer p {
   margin: 0;
+}
+
+.site-footer .footer-links {
+  overflow-wrap: anywhere;
 }
 
 /* ---------- modal ---------- */
@@ -1021,6 +1032,7 @@ a {
 .modal {
   width: min(660px, 100%);
   margin: auto 0;
+  min-width: 0;
   background: var(--bg-soft);
   border: 1px solid var(--line);
   border-radius: 14px;
