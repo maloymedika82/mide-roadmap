@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Up.computer / Mide roadmap · черновик</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="js-off">
+    <script>
+      document.body.className = "";
+    </script>
+    <a class="skip-link" href="#stage-nav">К этапам</a>
+
+    <header class="site-header">
+      <div class="wrap header-row">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">U</div>
+          <div class="brand-text">
+            <h1>Up.computer / Mide roadmap</h1>
+            <p id="intro-line">Четыре этапа по порядку, без дат</p>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="draft-badge"><span class="dot" aria-hidden="true"></span>Черновик</span>
+          <span id="dataset-count">16 пунктов · 4 этапа + исследования</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <noscript>
+        <div class="honesty">
+          <p>
+            <strong>Нужен JavaScript.</strong> Карточки строятся из файла данных на этой же странице.
+            Без скриптов ничего не отображается и ничего никуда не отправляется.
+          </p>
+        </div>
+      </noscript>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <h2 id="hero-title" class="visually-hidden">Порядок этапов</h2>
+        <p class="order-chain" id="order-chain">
+          1. Стабильность и скорость → 2. Рабочие копии и Canvas → 3. Чат с агентами → 4. Стартовый экран и оформление
+        </p>
+        <p class="order-note" id="order-note">Предлагаемый порядок, можно менять.</p>
+        <p class="honesty-tag" id="honesty-line">
+          <strong>Черновик roadmap. Реализация функций не заявляется.</strong>
+          <a class="more-link" id="honesty-toggle" href="#about-statuses">О статусах</a>
+        </p>
+        <details class="honesty-disclosure" id="about-statuses">
+          <summary>Как читать статусы и источники</summary>
+          <div class="honesty" id="honesty-body"></div>
+        </details>
+      </section>
+
+      <nav class="stage-nav" id="stage-nav" aria-label="Этапы roadmap"></nav>
+
+      <section class="controls-secondary" aria-label="Поиск и направления">
+        <div class="search-box">
+          <label class="visually-hidden" for="search">Поиск по roadmap</label>
+          <input
+            id="search"
+            type="search"
+            placeholder="Поиск: рабочие копии, звуки, обои…  ( / )"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button class="search-clear" id="search-clear" type="button" aria-label="Очистить поиск">×</button>
+        </div>
+        <details class="tracks-disclosure" id="tracks-disclosure">
+          <summary>Направления <span class="tracks-badge" id="tracks-badge" hidden></span></summary>
+          <div class="chips" id="track-chips" role="group" aria-label="Фильтр по направлению"></div>
+        </details>
+      </section>
+
+      <div class="result-meta" id="result-meta">
+        <span id="result-line">Показано: <strong id="result-count"></strong></span>
+        <button class="reset" id="reset-filters" type="button">Сбросить фильтры</button>
+      </div>
+
+      <div class="sequence" id="board" aria-live="polite"></div>
+
+      <div class="no-results" id="no-results" hidden>
+        <strong>Ничего не найдено</strong>
+        <span>Попробуйте другой запрос или сбросьте фильтры.</span>
+      </div>
+
+      <noscript>
+        <div class="no-results">
+          <strong>Карточки roadmap не отрисованы</strong>
+          <span>Для интерактивного списка включите JavaScript. Данные лежат в файле data.js рядом с этой страницей.</span>
+        </div>
+      </noscript>
+
+      <section class="section" aria-labelledby="reuse-title">
+        <div class="section-head">
+          <h2 id="reuse-title">Что уже есть и переиспользуется</h2>
+          <p>Эти вещи уже работают в приложении, roadmap их не переизобретает.</p>
+        </div>
+        <div class="reuse-grid" id="reuse-grid"></div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Черновик roadmap. Реализация перечисленных функций не заявляется. Статическая страница без сервера, без сетевых запросов и без хранения состояния.</p>
+        <p>Статус «исследовано» означает изучение по исходникам, а не измеренный результат.</p>
+      </footer>
+    </main>
+
+    <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-body">
+        <div class="modal-head">
+          <div>
+            <h2 id="modal-title"></h2>
+            <div class="modal-tags" id="modal-tags"></div>
+          </div>
+          <button class="modal-close" id="modal-close" type="button" aria-label="Закрыть">✕</button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+        <div class="modal-foot">
+          <span>Черновик roadmap</span>
+          <span class="esc"><kbd>Esc</kbd> закрыть</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
