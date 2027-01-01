@@ -292,7 +292,7 @@ window.ROADMAP = {
       ],
       sources: [
         "Согласованное решение пользователя",
-        "Официальные страницы Blaxel: https://blaxel.ai/pricing, https://docs.blaxel.ai/Overview, https://docs.blaxel.ai/Quotas, https://docs.blaxel.ai/Expiration, https://docs.blaxel.ai/authentication-mcp (сверено 2027-01-01)",
+        "Официальные страницы Blaxel: https://blaxel.ai/pricing, https://docs.blaxel.ai/Overview, https://docs.blaxel.ai/Sandboxes/Overview, https://docs.blaxel.ai/Security/Quotas, https://docs.blaxel.ai/Sandboxes/Expiration, https://docs.blaxel.ai/Sandboxes/MCP, https://docs.blaxel.ai/auth (сверено 2027-01-01)",
         "docs/internals/05_remote.md (удалённое окружение, peer links, соединение это транспорт, а не другая модель исполнения)",
         "docs/internals/06_t3-connect.md (UpComputer Connect и relay как один из способов подключения)",
         "docs/user/remote-access.md (как пользователь подключается к хосту сегодня)",
