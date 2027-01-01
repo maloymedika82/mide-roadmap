@@ -15,6 +15,7 @@
   --violet: #bb9af7;
   --slate: #7f8a9b;
   --red: #f7768e;
+  --teal: #63c9c0;
   --radius: 12px;
   --radius-sm: 8px;
   --maxw: 1140px;
@@ -38,6 +39,7 @@
     --violet: #7a4fbf;
     --slate: #64707f;
     --red: #b42332;
+    --teal: #1f7a72;
   }
 }
 
@@ -753,6 +755,11 @@ a {
 .tag-exp {
   border-color: rgba(187, 154, 247, 0.45);
   color: var(--violet);
+}
+
+.tag-strategic {
+  border-color: rgba(99, 201, 192, 0.45);
+  color: var(--teal);
 }
 
 .tag-verify[data-v="допущение"] {

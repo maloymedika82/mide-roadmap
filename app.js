@@ -192,7 +192,11 @@
       return (stageById[i.stage] || {}).isResearch;
     }).length;
     els.datasetCount.textContent =
-      DATA.items.length + " пунктов · " + MAIN_STAGES.length + " этапа · " + researchCount + " исследование";
+      DATA.items.length +
+      " пунктов · " +
+      plural(MAIN_STAGES.length, "этап", "этапа", "этапов") +
+      " · " +
+      plural(researchCount, "исследование", "исследования", "исследований");
   }
 
   /* ---------- stage navigation ---------- */
@@ -316,6 +320,7 @@
     var top = el("div", "card-top");
     top.appendChild(verificationTag(item));
     if (item.experimental) top.appendChild(el("span", "tag tag-exp", "эксперимент"));
+    if (item.strategic) top.appendChild(el("span", "tag tag-strategic", "стратегическая цель"));
     article.appendChild(top);
 
     article.appendChild(el("h4", "card-title", item.title));
@@ -548,6 +553,7 @@
       els.modalTags.appendChild(trTag);
     }
     if (item.experimental) els.modalTags.appendChild(el("span", "tag tag-exp", "эксперимент"));
+    if (item.strategic) els.modalTags.appendChild(el("span", "tag tag-strategic", "стратегическая цель"));
     els.modalTags.appendChild(verificationTag(item));
 
     els.modalBody.textContent = "";
